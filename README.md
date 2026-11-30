@@ -31,7 +31,30 @@ multi-workspace and multi-tenant from the database up.
 
 ### Zekr AI — Quran tafseer
 An Arabic-first Quran reading and tafseer assistant that works offline.
+Live at [zekr.by.zooka-ai.com](https://zekr.by.zooka-ai.com) ·
 [zekr-ai-quran-tafseer](https://github.com/ZOOKA-AI/zekr-ai-quran-tafseer)
+
+## Projects
+
+Every repository in this account, with its status, dependencies and security state, is audited in
+the **[ZOOKA-AI Project Registry](https://github.com/ZOOKA-AI/platform/blob/main/docs/PROJECT_REGISTRY.md)**.
+
+| Project | Repository | Status | Live |
+|---|---|---|---|
+| ZOOKA-AI Platform | [platform](https://github.com/ZOOKA-AI/platform) | production | [zooka-ai.com](https://zooka-ai.com) · [platform.zooka-ai.com](https://platform.zooka-ai.com) |
+| Zekr AI | [zekr-ai-quran-tafseer](https://github.com/ZOOKA-AI/zekr-ai-quran-tafseer) | production | [zekr.by.zooka-ai.com](https://zekr.by.zooka-ai.com) |
+| AIS agent | [zooka-ais-agent](https://github.com/ZOOKA-AI/zooka-ais-agent) | experimental | [zooka-ais-agent.vercel.app](https://zooka-ais-agent.vercel.app) |
+| Oval Factory ERP | [factory-erp-core](https://github.com/ZOOKA-AI/factory-erp-core) | experimental | — |
+
+**Original work, not copies.** `platform` and `zekr-ai-quran-tafseer` are built here. Template
+copies that earlier versions started from (`nextjs-ai-chatbot`, `nextjs-boilerplate`,
+`nextjs-with-supabase`) are kept for reference only and are labelled as such in the registry, with
+their original licences and attribution intact — `platform/NOTICE` records the Vercel AI Chatbot
+provenance explicitly.
+
+The architecture, and how the platform, its database, the automation layer and the satellite
+products connect, is drawn in
+[ARCHITECTURE_MAP.md](https://github.com/ZOOKA-AI/platform/blob/main/docs/ARCHITECTURE_MAP.md).
 
 ## Engineering
 
@@ -68,8 +91,10 @@ not ours, and they are not the product.
 **ZOOKA AI** منصّة واحدة تجمع المحادثة والوكلاء الأذكياء والأتمتة والاستوديو الإبداعي والتكاملات
 وإدارة المؤسسات، مبنية لتُشغَّل على بنية تحتية تملكها.
 
-- **ZOOKA-AI** — المنتج الأساسي، يعمل فعليًا على zooka-ai.com.
-- **Zekr AI** — مساعد لتفسير القرآن مع قراءة تعمل دون اتصال.
+- **ZOOKA-AI** — المنتج الأساسي، يعمل فعليًا على zooka-ai.com وplatform.zooka-ai.com.
+- **Zekr AI** — مساعد لتفسير القرآن مع قراءة تعمل دون اتصال، يعمل على zekr.by.zooka-ai.com.
+- **سجل المشاريع** — كل مستودع وحالته واعتمادياته وأمنه في
+  [PROJECT_REGISTRY](https://github.com/ZOOKA-AI/platform/blob/main/docs/PROJECT_REGISTRY.md).
 
 المبدأ: لا نعرض إلا ما يعمل، وما لم يُنجَز لا يُذكر.
 
