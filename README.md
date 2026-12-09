@@ -1,7 +1,7 @@
 <h1 align="center">ZOOKA AI</h1>
 
 <p align="center"><strong>تقنية بإيمان، تقدّم بأخلاق</strong><br/>
-<em>Founder &amp; product engineer, building AI products from the UAE 🇦🇪</em></p>
+<em>An Arabic and English AI workspace for businesses, built in the UAE 🇦🇪</em></p>
 
 <p align="center">
   <a href="https://zooka-ai.com"><img src="https://img.shields.io/badge/Live-zooka--ai.com-2E86AB?style=for-the-badge" alt="Live product"></a>
@@ -18,16 +18,15 @@
 ## Building
 
 ### ZOOKA-AI — the platform
-One workspace for businesses that want AI to do the work, not just answer questions.
-Chat, autonomous agents, workflow automation, integrations and a creative studio,
-multi-workspace and multi-tenant from the database up.
+Businesses use ZOOKA AI for chat, documents and projects. Each workspace can
+also use the agents, integrations and studio tools enabled for its plan.
 
 | | |
 |---|---|
 | Live product | [zooka-ai.com](https://zooka-ai.com) |
 | Source | [ZOOKA-AI/platform](https://github.com/ZOOKA-AI/platform) |
-| Model access | AI Gateway, Groq, Google — provider-agnostic, self-hostable |
-| Status | Running in production, billing in test mode, paid features gated |
+| Plans | [Current plans and pricing](https://zooka-ai.com/pricing) |
+| Data handling | [How ZOOKA AI processes messages and connected account data](https://zooka-ai.com/privacy) |
 
 ### Zekr AI — Quran tafseer
 An Arabic-first Quran reading and tafseer assistant that works offline.
@@ -36,8 +35,9 @@ Live at [zekr.by.zooka-ai.com](https://zekr.by.zooka-ai.com) ·
 
 ## Projects
 
-Every repository in this account, with its status, dependencies and security state, is audited in
-the **[ZOOKA-AI Project Registry](https://github.com/ZOOKA-AI/platform/blob/main/docs/PROJECT_REGISTRY.md)**.
+The [ZOOKA-AI Project Registry](https://github.com/ZOOKA-AI/platform/blob/main/docs/PROJECT_REGISTRY.md)
+identifies the platform, other products, and separate service projects on this account.
+The registry records when it was audited.
 
 | Project | Repository | Status | Live |
 |---|---|---|---|
@@ -65,8 +65,8 @@ The interesting parts are not the frameworks:
 
 - **Atomic quota reservation** — the monthly limit and the usage row are written in one
   transaction under a per-workspace lock, so concurrent runs cannot both pass the check.
-- **Tenant isolation** — every query is scoped to a workspace; a request from one workspace
-  cannot read another's resources, proven by test, not by convention.
+- **Workspace isolation** — the [tenant isolation tests](https://github.com/ZOOKA-AI/platform/blob/main/tests/unit/tenant-db-proxy.test.ts)
+  check how database requests use the active workspace.
 - **Honest gating** — a capability that is not built or not enabled says so, in the UI and in
   the API response, instead of failing silently.
 
@@ -76,7 +76,8 @@ The interesting parts are not the frameworks:
 - Multi-tenant isolation by architecture
 - Reliable automation over clever demos
 - Production-grade infrastructure and honest status
-- Privacy-conscious AI: no customer content leaving the workspace
+- Clear disclosure of how selected model providers process messages and requested
+  content from connected accounts. [Privacy policy](https://zooka-ai.com/privacy)
 
 ## Upstream
 
@@ -88,15 +89,14 @@ not ours, and they are not the product.
 
 ## بالعربية
 
-**ZOOKA AI** منصّة واحدة تجمع المحادثة والوكلاء الأذكياء والأتمتة والاستوديو الإبداعي والتكاملات
-وإدارة المؤسسات، مبنية لتُشغَّل على بنية تحتية تملكها.
+**ZOOKA AI** مساحة عمل للشركات بالعربية والإنجليزية، تجمع المحادثة والمستندات والمشاريع.
+تحدّد الباقة وإعدادات مساحة العمل الوكلاء والتكاملات وأدوات الاستوديو المتاحة.
 
 - **ZOOKA-AI** — المنتج الأساسي، يعمل فعليًا على zooka-ai.com وplatform.zooka-ai.com.
 - **Zekr AI** — مساعد لتفسير القرآن مع قراءة تعمل دون اتصال، يعمل على zekr.by.zooka-ai.com.
-- **سجل المشاريع** — كل مستودع وحالته واعتمادياته وأمنه في
-  [PROJECT_REGISTRY](https://github.com/ZOOKA-AI/platform/blob/main/docs/PROJECT_REGISTRY.md).
-
-المبدأ: لا نعرض إلا ما يعمل، وما لم يُنجَز لا يُذكر.
+- **سجل المشاريع** — يبيّن السجل مستودع المنصة ومنتجات الحساب ومشاريع الخدمات المنفصلة وتاريخ مراجعتها.
+  [سجل المشاريع](https://github.com/ZOOKA-AI/platform/blob/main/docs/PROJECT_REGISTRY.md)
+- [الباقات والأسعار الحالية](https://zooka-ai.com/pricing) · [سياسة الخصوصية](https://zooka-ai.com/privacy)
 
 </div>
 
